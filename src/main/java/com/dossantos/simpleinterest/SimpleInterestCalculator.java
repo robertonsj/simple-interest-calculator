@@ -31,9 +31,9 @@ public class SimpleInterestCalculator {
         return principal.add(interestAmount);
     }
 
-
     // Just for simple assignment test purpose
     public BigDecimal getAnnualInterestRate() {
         return annualInterestRate;
     }
+
 }

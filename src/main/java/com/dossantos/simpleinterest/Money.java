@@ -26,6 +26,7 @@ public final class Money {
         return new Money(this.amount.multiply(other));
     }
 
+
     @Override
     public boolean equals(Object o) {
         if(this == o) return true;
