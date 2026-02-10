@@ -22,6 +22,10 @@ public final class Money {
         return new Money(this.amount.add(other.amount));
     }
 
+    public Money multiply(BigDecimal other) {
+        return new Money(this.amount.multiply(other));
+    }
+
     @Override
     public boolean equals(Object o) {
         if(this == o) return true;
